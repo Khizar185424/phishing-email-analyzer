@@ -1,0 +1,122 @@
+
+╔══════════════════════════════════════════════════════════╗
+║         PHISHING EMAIL ANALYZER — SOC REPORT             ║
+╚══════════════════════════════════════════════════════════╝
+
+Report Generated  : 2026-05-09 19:48:16
+Analyst           : Khizar Malik (SOC L1)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EXECUTIVE SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Total Emails Analyzed : 5
+Phishing Detected     : 3
+Suspicious            : 0
+Safe                  : 2
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔴 EMAIL 1 — PHISHING (Score: 30/30)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+From    : security@paypa1.com
+Subject : URGENT: Your account has been suspended! Verify immediately!
+Links   : http://paypal-secure-verify.suspicious-site.com/login
+
+Indicators Found:
+  ⚡ Suspicious sender domain: paypa1.com
+  ⚡ Domain contains number substitution (e.g. 0 for o): paypa1.com
+  ⚡ Urgency language detected: 'urgent'
+  ⚡ Urgency language detected: 'immediate'
+  ⚡ Urgency language detected: 'suspended'
+  ⚡ Urgency language detected: 'verify'
+  ⚡ Urgency language detected: 'permanently closed'
+  ⚡ Urgency language detected: 'suspicious activity'
+  ⚡ Sensitive information requested: 'verify your identity'
+  ⚡ Suspicious URL detected: http://paypal-secure-verify.suspicious-site.com/login
+  ⚡ Suspicious URL detected: http://paypal-secure-verify.suspicious-site.com/login
+  ⚡ Suspicious URL detected: http://paypal-secure-verify.suspicious-site.com/login
+  ⚡ Suspicious URL detected: http://paypal-secure-verify.suspicious-site.com/login
+  ⚡ Suspicious URL detected: http://paypal-secure-verify.suspicious-site.com/login
+  ⚡ Unsecured HTTP link found (not HTTPS)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🟢 EMAIL 2 — SAFE (Score: 0/30)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+From    : john.smith@gmail.com
+Subject : Meeting tomorrow at 10am
+Links   : none
+
+Indicators Found:
+  ⚡ Sender domain appears legitimate
+  ⚡ No links found in email
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔴 EMAIL 3 — PHISHING (Score: 30/30)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+From    : hr@company-payroll.xyz
+Subject : Immediate Action Required - Salary Update
+Links   : http://fake-payroll.xyz/verify-bank?id=12345
+
+Indicators Found:
+  ⚡ Suspicious sender domain: company-payroll.xyz
+  ⚡ Suspicious sender domain: company-payroll.xyz
+  ⚡ Urgency language detected: 'immediate'
+  ⚡ Urgency language detected: 'verify'
+  ⚡ Urgency language detected: 'confirm'
+  ⚡ Sensitive information requested: 'password'
+  ⚡ Sensitive information requested: 'bank details'
+  ⚡ Sensitive information requested: 'credentials'
+  ⚡ Sensitive information requested: 'enter your'
+  ⚡ Suspicious URL detected: http://fake-payroll.xyz/verify-bank?id=12345
+  ⚡ Suspicious URL detected: http://fake-payroll.xyz/verify-bank?id=12345
+  ⚡ Suspicious URL detected: http://fake-payroll.xyz/verify-bank?id=12345
+  ⚡ Unsecured HTTP link found (not HTTPS)
+  ⚡ URL contains suspicious parameters
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🟢 EMAIL 4 — SAFE (Score: 0/30)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+From    : newsletter@amazon.com
+Subject : Your Amazon order has shipped!
+Links   : https://amazon.com/orders/track
+
+Indicators Found:
+  ⚡ Sender domain appears legitimate
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔴 EMAIL 5 — PHISHING (Score: 30/30)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+From    : it-support@micros0ft-helpdesk.xyz
+Subject : WARNING: Your Microsoft account will be deleted in 24 hours
+Links   : http://micros0ft-verify.xyz/login
+
+Indicators Found:
+  ⚡ Suspicious sender domain: micros0ft-helpdesk.xyz
+  ⚡ Suspicious sender domain: micros0ft-helpdesk.xyz
+  ⚡ Suspicious sender domain: micros0ft-helpdesk.xyz
+  ⚡ Domain contains number substitution (e.g. 0 for o): micros0ft-helpdesk.xyz
+  ⚡ Urgency language detected: 'warning'
+  ⚡ Urgency language detected: 'verify'
+  ⚡ Urgency language detected: 'act fast'
+  ⚡ Urgency language detected: 'limited time'
+  ⚡ Urgency language detected: 'will be deleted'
+  ⚡ Sensitive information requested: 'password'
+  ⚡ Sensitive information requested: 'username'
+  ⚡ Sensitive information requested: 'enter your'
+  ⚡ Suspicious URL detected: http://micros0ft-verify.xyz/login
+  ⚡ Suspicious URL detected: http://micros0ft-verify.xyz/login
+  ⚡ Suspicious URL detected: http://micros0ft-verify.xyz/login
+  ⚡ Suspicious URL detected: http://micros0ft-verify.xyz/login
+  ⚡ Unsecured HTTP link found (not HTTPS)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+RECOMMENDED ACTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  1. Quarantine all PHISHING emails immediately
+  2. Block sender domains flagged as suspicious
+  3. Alert affected users not to click any links
+  4. Escalate to SOC L2 for further investigation
+  5. Submit phishing URLs to VirusTotal for analysis
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+END OF REPORT — Phishing Email Analyzer v1.0
+Analyst: Khizar Malik | Generated: 2026-05-09 19:48:16
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

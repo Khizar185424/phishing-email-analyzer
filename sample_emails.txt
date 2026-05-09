@@ -1,0 +1,29 @@
+EMAIL 1
+From: security@paypa1.com
+Subject: URGENT: Your account has been suspended! Verify immediately!
+Body: Dear Customer, Your PayPal account has been suspended due to suspicious activity. Click here immediately to verify your identity or your account will be permanently closed within 24 hours. Visit: http://paypal-secure-verify.suspicious-site.com/login
+Links: http://paypal-secure-verify.suspicious-site.com/login
+
+EMAIL 2
+From: john.smith@gmail.com
+Subject: Meeting tomorrow at 10am
+Body: Hi team, just a reminder that we have our weekly meeting tomorrow at 10am in the conference room. Please bring your laptops. See you there!
+Links: none
+
+EMAIL 3
+From: hr@company-payroll.xyz
+Subject: Immediate Action Required - Salary Update
+Body: Dear Employee, We need to verify your bank details immediately for salary processing. Your payment will be on hold until you confirm. Click here: http://fake-payroll.xyz/verify-bank?id=12345 Password required: enter your company credentials
+Links: http://fake-payroll.xyz/verify-bank?id=12345
+
+EMAIL 4
+From: newsletter@amazon.com
+Subject: Your Amazon order has shipped!
+Body: Hello, your order #123-456 has been shipped and will arrive by Friday. Track your package using the link in your account dashboard.
+Links: https://amazon.com/orders/track
+
+EMAIL 5
+From: it-support@micros0ft-helpdesk.xyz
+Subject: WARNING: Your Microsoft account will be deleted in 24 hours
+Body: Your Microsoft account shows unusual signin activity from Russia. You must verify your account NOW or lose access permanently. Enter your username and password here: http://micros0ft-verify.xyz/login. Act fast! Limited time!
+Links: http://micros0ft-verify.xyz/login
